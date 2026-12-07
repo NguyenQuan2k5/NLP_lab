@@ -1,0 +1,15 @@
+experiment,setting,EM,F1,training_time
+Exp1_ContextLength,max_length=128,63.40,73.27,326.2s
+Exp1_ContextLength,max_length=256,61.00,71.42,167.5s
+Exp1_ContextLength,max_length=384,61.50,71.45,212.0s
+Exp2_MainModel,DistilBERT_epochs=3_len=384,63.70,73.55,304.8s
+Exp3_BaselineVsModel,KeywordOverlapBaseline,5.00,18.42,0.2s
+Exp3_BaselineVsModel,FineTunedTransformer,63.70,73.55,304.8s
+Exp4_QC_Matching,Transformer_HighOverlap(>=0.75)_n=426,69.25,78.61,-
+Exp4_QC_Matching,Baseline_HighOverlap(>=0.75)_n=426,5.87,20.51,-
+Exp4_QC_Matching,Transformer_LowOverlap(<=0.45)_n=152,49.34,60.68,-
+Exp4_QC_Matching,Baseline_LowOverlap(<=0.45)_n=152,5.26,14.18,-
+Exp5_AnswerLength,tokens=1_n=318,67.30,73.01,-
+Exp5_AnswerLength,tokens=2-3_n=440,70.23,77.77,-
+Exp5_AnswerLength,tokens=4-6_n=160,55.00,72.80,-
+Exp5_AnswerLength,tokens=7+_n=82,31.71,54.45,-
